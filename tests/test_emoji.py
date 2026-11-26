@@ -17,6 +17,7 @@ def test_str_repr():
 
 def test_replace():
     assert Emoji.replace("my code is :pile_of_poo:") == "my code is 💩"
+    assert Emoji.replace("text without colons") == "text without colons"
 
 
 def test_render():
